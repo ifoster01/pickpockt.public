@@ -1,4 +1,4 @@
-# 🏆 PickPocket Sports Predictions
+# 🏆 PickPockt Sports Predictions
 
 A machine learning-powered sports prediction platform providing data-driven insights for NFL, UFC, and ATP events.
 
